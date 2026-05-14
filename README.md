@@ -2,32 +2,77 @@
 
 Simple REST API built with Node.js and Express.
 
-## Features
+## Description
 
-- CRUD operations
-- REST API structure
-- Middleware logging
-- Basic validation
-- In-memory data storage
+This project is a simple backend API for managing tasks.  
+It demonstrates REST principles, CRUD operations, and basic project structure in Node.js.
 
 ## Tech Stack
 
 - Node.js
 - Express.js
 
-## Endpoints
+## Features
 
-### GET /tasks
-Get all tasks
+- Create task
+- Get all tasks
+- Get task by ID
+- Update task
+- Delete task
+- Middleware logging
+- Input validation
+- Modular architecture (controllers, routes, data layer)
 
-### GET /tasks/:id
-Get task by id
+## Project Structure
 
-### POST /tasks
-Create new task
+src/
+  controllers/
+  routes/
+  data/
+  app.js
+
+## API Endpoints
+
+### Get all tasks
+GET /tasks
+
+---
+
+### Get task by id
+GET /tasks/:id
+
+---
+
+### Create task
+POST /tasks
 
 Body:
-```json
 {
-  "title": "Task name"
+  "title": "Learn Node.js"
 }
+
+---
+
+### Update task
+PUT /tasks/:id
+
+Body:
+{
+  "title": "Updated title",
+  "completed": true
+}
+
+---
+
+### Delete task
+DELETE /tasks/:id
+
+---
+
+## How to run
+
+npm install  
+npm run dev
+
+Server runs on:
+http://localhost:3000
